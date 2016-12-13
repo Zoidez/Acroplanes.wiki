@@ -10,4 +10,4 @@ World represents a class in the game code.
     World.height: 4500;
 ---
 ##Methods:
-    [World.remove]([[World.remove|World.remove()]])
+    [World.remove]([[World.remove|World.remove\(\)]])
