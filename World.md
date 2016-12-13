@@ -1,4 +1,4 @@
-#World
+<a name="World">#World</a>
 
 World represents a class in the game code.
 
