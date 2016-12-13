@@ -27,6 +27,8 @@ gravity: [[Force|Force]]
 Methods:
 ---
 [[Plane.damage()|Plane.damage()]]
+
 [[Plane.die()|Plane.die()]]
+
 [[Plane.tick()|Plane.tick()]]
 ---
