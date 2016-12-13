@@ -1,6 +1,4 @@
-<a name="World">World</a>
-
-World represents a class in the game code.
+<a name="World">World</a> represents a class in the game code.
 
 ---
 ##Specifics:
