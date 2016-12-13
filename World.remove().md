@@ -9,5 +9,5 @@
     Nothing
 ---
 ##Called by:
-    [[Bullet.prorotype.initialize|Bullet]]
+[[Bullet.prorotype.initialize|Bullet]]
 ---
