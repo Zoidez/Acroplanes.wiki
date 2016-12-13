@@ -3,7 +3,7 @@
    The function removes bullets from the `World` object.
 ---
 ##Parameters:
-    id //The id of a [[bullet|Bullet]] that needs to be removed.
+    id //The id of a bullet that needs to be removed.
 ---
 ##Returns:
     Nothing
